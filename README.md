@@ -1,15 +1,19 @@
 # Контур DJ · Kontur DJ
 
-**[Скачать для Mac · Download for Mac — DMG 0.10.0](https://github.com/kostan2000-blip/kontur-dj-releases/releases/download/v0.10.0/Kontur-DJ-0.10.0-macOS-arm64.dmg)** &nbsp; · &nbsp; [Русский](#русский) &nbsp; · &nbsp; [English](#english) &nbsp; · &nbsp; [История · Releases](https://github.com/kostan2000-blip/kontur-dj-releases/releases)
+**[Скачать для Mac · Download for Mac — DMG 0.10.1](https://github.com/kostan2000-blip/kontur-dj-releases/releases/download/v0.10.1/Kontur-DJ-0.10.1-macOS-arm64.dmg)** &nbsp; · &nbsp; [Русский](#русский) &nbsp; · &nbsp; [English](#english) &nbsp; · &nbsp; [История · Releases](https://github.com/kostan2000-blip/kontur-dj-releases/releases)
 
 **Apple silicon · macOS 14+ · Тестовая версия / Test build · Интерфейс на русском / Russian UI**
 
 Соберите сет из своей музыки и послушайте, как треки звучат вместе, ещё до выхода за пульт.  
 Plan a DJ set from your own tracks and hear each transition before you step up to the decks.
 
-![Демонстрационный часовой сет с двумя деками, графиком энергии и точками входа и выхода / One-hour demo set with two decks, an energy curve and mix points](docs/set-0.10.0.png)
+![Демонстрационный часовой сет с двумя деками, графиком энергии и точками входа и выхода / One-hour demo set with two decks, an energy curve and mix points](docs/set-0.10.1.png)
 
 ## Русский
+
+### Руководство внутри приложения
+
+Откройте **Справка → Открыть руководство**. В девятистраничном PDF на русском есть восемь снимков экрана, от первого импорта до экспорта сета. **Справка → Сохранить PDF как…** сохраняет отдельную копию в выбранной папке. Обе команды работают без интернета. При обновлении программы вы получаете руководство для её версии.
 
 ### Первый сет
 
@@ -20,7 +24,7 @@ Plan a DJ set from your own tracks and hear each transition before you step up t
 
 ### Установка и первое открытие
 
-1. [Скачайте DMG](https://github.com/kostan2000-blip/kontur-dj-releases/releases/download/v0.10.0/Kontur-DJ-0.10.0-macOS-arm64.dmg). Закройте прежнюю версию, откройте образ, перенесите **«Контур DJ»** в **«Программы»** и запустите оттуда. Если у вас 0.9.0 или старше, выполните этот переход вручную один раз.
+1. [Скачайте DMG](https://github.com/kostan2000-blip/kontur-dj-releases/releases/download/v0.10.1/Kontur-DJ-0.10.1-macOS-arm64.dmg). Закройте прежнюю версию, откройте образ, перенесите **«Контур DJ»** в **«Программы»** и запустите оттуда. Если у вас 0.9.0 или старше, выполните этот переход вручную один раз.
 2. Сборка подписана локально, без нотариального заверения Apple. Если macOS не может проверить разработчика, закройте предупреждение. Убедитесь, что скачали файл из этого выпуска. Для проверенной копии откройте ** → Системные настройки → Конфиденциальность и безопасность**. Прокрутите вниз и нажмите **«Все равно открыть»** рядом с «Контур DJ». Подтвердите действие и нажмите **«Открыть»**.
 3. Кнопка доступна примерно час после попытки запуска. При предупреждении о вредоносном ПО или повреждении файла остановитесь. [Инструкция Apple](https://support.apple.com/ru-ru/guide/mac-help/mh40616/mac).
 4. В **«Контур DJ» → «Настройки…»** (⌘,) включите **«Автоматически обновлять»** или используйте «Проверить обновления…». Вход в GitHub не нужен. Перед перезапуском программа дождётся остановки звука и сохранения правок. Канал включает тестовые выпуски.
@@ -31,6 +35,10 @@ Plan a DJ set from your own tracks and hear each transition before you step up t
 
 ## English
 
+### Built-in guide
+
+Choose **Справка → Открыть руководство** (Help → Open Guide). The nine-page Russian PDF contains eight screenshots covering import, set planning and export. Choose **Справка → Сохранить PDF как…** (Help → Save PDF As) to keep a separate copy. Both commands work offline. Each update includes its matching guide.
+
 ### Try your first set
 
 1. **Prepare (Подготовка).** Drop in a folder or a selection of MP3, WAV or AIFF tracks. Start in analysis-only mode (Только анализ). Review BPM, musical key, Camelot code, energy, genre suggestions and cue points.
@@ -40,7 +48,7 @@ Plan a DJ set from your own tracks and hear each transition before you step up t
 
 ### Install and open
 
-1. [Download the DMG](https://github.com/kostan2000-blip/kontur-dj-releases/releases/download/v0.10.0/Kontur-DJ-0.10.0-macOS-arm64.dmg). Quit any older version. Open the disk image, drag **Контур DJ** to **Applications** and launch it from there. Users on 0.9.0 or earlier need this one manual upgrade.
+1. [Download the DMG](https://github.com/kostan2000-blip/kontur-dj-releases/releases/download/v0.10.1/Kontur-DJ-0.10.1-macOS-arm64.dmg). Quit any older version. Open the disk image, drag **Контур DJ** to **Applications** and launch it from there. Users on 0.9.0 or earlier need this one manual upgrade.
 2. This build is locally signed and has not been notarized by Apple. If macOS cannot verify the developer, dismiss the alert. Confirm that your copy came from this release. For a copy you trust, open ** → System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Контур DJ. Authenticate if prompted and click **Open**.
 3. The button appears for about an hour after a launch attempt. Stop if macOS reports malware or file damage. [Apple guide](https://support.apple.com/en-us/guide/mac-help/mh40616/mac).
 4. Choose **Контур DJ → Настройки…** (⌘,) and enable **Автоматически обновлять** for automatic updates. Choose **Проверить обновления…** to check manually. No GitHub sign-in is required. The app waits for playback to stop and edits to be saved before restarting. This channel includes test builds.
@@ -51,7 +59,7 @@ For personal, non-commercial testing only. [Report an issue](https://github.com/
 
 ---
 
-[0.10.0 · SHA-256 · Что нового / Release notes](https://github.com/kostan2000-blip/kontur-dj-releases/releases/tag/v0.10.0) · [FFmpeg 7.1.6](https://ffmpeg.org/releases/ffmpeg-7.1.6.tar.xz) (LGPL 2.1+) · [TagLib](https://taglib.org/) (MPL 1.1)
+[0.10.1 · SHA-256 · Что нового / Release notes](https://github.com/kostan2000-blip/kontur-dj-releases/releases/tag/v0.10.1) · [FFmpeg 7.1.6](https://ffmpeg.org/releases/ffmpeg-7.1.6.tar.xz) (LGPL 2.1+) · [TagLib](https://taglib.org/) (MPL 1.1)
 
 В этом репозитории находятся установщики и документация. Для установки выберите DMG. Лицензии и материалы сторонних компонентов находятся внутри приложения.  
 This repository hosts installers and documentation. Choose the DMG to install. Third-party notices and applicable source packages are included in the app.
